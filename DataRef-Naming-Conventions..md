@@ -10,7 +10,7 @@ The AW109SP specific datarefs begin with "aw109"
 
 I cannot see a condition where a button will have a value other than 0 or 1 as it's state indicates a press or not. 
 
-Buttons can be found in DataRefTool using "aw109.**button" in the search box and ensuring the .* (regex) button has been pressed in the datareftool dialog.
+Buttons can be found in DataRefTool using "aw109.**button" in the search box and ensuring the .** (regex) button has been pressed in the datareftool dialog.
 
 "switch" is used in the name of datarefs which are set to 1 (or more) in the switched on state and 0 in the switched off state.
 
