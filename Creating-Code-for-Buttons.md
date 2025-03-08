@@ -10,5 +10,7 @@ A command defintion which allows mapping of a physical momentary button such as 
 
 Taking each of these in turn the code to map a dataref to a variable looks like this;
 
+dr_fuel_valve1          = find_dataref("aw109/cockpit/switch/fuel/sov1") 
 
+This line of code maps the number one engine fuel shutoff valve position to a variable called dr_fuel_valve.
 
